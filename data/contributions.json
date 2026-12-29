@@ -1,42 +1,42 @@
 {
  "user": "hhlong7",
  "sample": false,
- "generated_at": "2026-12-28T20:00:16+00:00",
- "total": 630,
+ "generated_at": "2026-12-29T17:15:11+00:00",
+ "total": 711,
  "breakdown": {
-  "commits": 512,
-  "pullRequests": 67,
+  "commits": 591,
+  "pullRequests": 69,
   "issues": 0,
   "codeReview": 10
  },
  "languages": [
   {
    "name": "Python",
-   "bytes": 6580455
+   "bytes": 6611255
   },
   {
    "name": "TypeScript",
-   "bytes": 1545025
-  },
-  {
-   "name": "SystemVerilog",
-   "bytes": 1201686
+   "bytes": 1773844
   },
   {
    "name": "Rust",
-   "bytes": 992508
+   "bytes": 1315537
+  },
+  {
+   "name": "SystemVerilog",
+   "bytes": 1270232
   },
   {
    "name": "HTML",
-   "bytes": 677041
+   "bytes": 677063
   },
   {
    "name": "C",
-   "bytes": 618114
+   "bytes": 652555
   },
   {
    "name": "C++",
-   "bytes": 370845
+   "bytes": 371835
   },
   {
    "name": "Assembly",
@@ -48,23 +48,18 @@
   },
   {
    "name": "Tcl",
-   "bytes": 115048
+   "bytes": 136261
+  },
+  {
+   "name": "CSS",
+   "bytes": 103907
   },
   {
    "name": "Swift",
    "bytes": 95419
-  },
-  {
-   "name": "Makefile",
-   "bytes": 82175
   }
  ],
  "days": [
-  {
-   "date": "2025-12-29",
-   "count": 0,
-   "commits": 0
-  },
   {
    "date": "2025-12-30",
    "count": 0,
@@ -973,7 +968,7 @@
   {
    "date": "2026-06-29",
    "count": 1,
-   "commits": 2
+   "commits": 1
   },
   {
    "date": "2026-06-30",
@@ -1867,23 +1862,28 @@
   },
   {
    "date": "2026-12-25",
-   "count": 13,
-   "commits": 10
+   "count": 20,
+   "commits": 17
   },
   {
    "date": "2026-12-26",
-   "count": 8,
-   "commits": 6
+   "count": 30,
+   "commits": 28
   },
   {
    "date": "2026-12-27",
-   "count": 40,
-   "commits": 30
+   "count": 46,
+   "commits": 36
   },
   {
    "date": "2026-12-28",
-   "count": 5,
-   "commits": 4
+   "count": 42,
+   "commits": 40
+  },
+  {
+   "date": "2026-12-29",
+   "count": 9,
+   "commits": 8
   }
  ]
 }
